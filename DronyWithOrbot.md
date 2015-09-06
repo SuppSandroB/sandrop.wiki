@@ -19,7 +19,7 @@ Drony->Settings->Wifi->Edit local proxy ->Enable local proxy chain
 
 ![Enable local proxy chain](http://3.bp.blogspot.com/-O-YSKkZ_Y3Y/VewVV3OHrhI/AAAAAAAAAho/gk2s1mAvw7U/s320/enable_local_proxy_chain.png)
 
-Enable Orbot as local proxy 
+Enable Orbot as local proxy. Long press and select Enable. In not installed click Install to install it from Google Play.
 
 ![Enable Orbot as local proxy](http://4.bp.blogspot.com/-Rpjw6_jClx0/VewVc5iLxgI/AAAAAAAAAhw/Fu2ILWxRRS4/s320/enable_orbot_local_proxy.png)
 
@@ -31,5 +31,6 @@ If all goes okey, Orbot will use Drony to create connection.
 
 ![Notificatinon if all set okey](http://2.bp.blogspot.com/-U8E-enG7Jqg/VMUM785StQI/AAAAAAAAAd8/X62JxvnJoZA/s320/notifications.png)
 ![Orbot working okey](http://1.bp.blogspot.com/-mfWkDAL1TGI/VMUM9oxo0JI/AAAAAAAAAeE/3YjN27-y6KA/s320/check_tor_chrome.png)
+
 Drony will then redirect all other apps traffic to Orbot SOCKS server. 
 
