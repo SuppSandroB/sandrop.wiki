@@ -16,5 +16,3 @@ Not Manual and localhost 8020.
 Drony currently only redirect traffic from vpn to Orbot.
 
 Select in Drony local SOCKS server to be Orbot and use port 9050 and 5400. 
-
-http://1.bp.blogspot.com/-IRssfMdcD4k/VMUM2j1eMXI/AAAAAAAAAdk/d_Pa88cDi-k/s320/device-2015-01-25-161024.png![Orbot](http://1.bp.blogspot.com/-IRssfMdcD4k/VMUM2j1eMXI/AAAAAAAAAdk/d_Pa88cDi-k/s320/device-2015-01-25-161024.png)![Orbot](http://1.bp.blogspot.com/-IRssfMdcD4k/VMUM2j1eMXI/AAAAAAAAAdk/d_Pa88cDi-k/s320/device-2015-01-25-161024.png)![Orbot](http://1.bp.blogspot.com/-IRssfMdcD4k/VMUM2j1eMXI/AAAAAAAAAdk/d_Pa88cDi-k/s320/device-2015-01-25-161024.png)![Orbot](http://1.bp.blogspot.com/-IRssfMdcD4k/VMUM2j1eMXI/AAAAAAAAAdk/d_Pa88cDi-k/s320/device-2015-01-25-161024.png)![Orbot](http://1.bp.blogspot.com/-IRssfMdcD4k/VMUM2j1eMXI/AAAAAAAAAdk/d_Pa88cDi-k/s320/device-2015-01-25-161024.png)![Orbot](http://1.bp.blogspot.com/-IRssfMdcD4k/VMUM2j1eMXI/AAAAAAAAAdk/d_Pa88cDi-k/s320/device-2015-01-25-161024.png)![Orbot](http://1.bp.blogspot.com/-IRssfMdcD4k/VMUM2j1eMXI/AAAAAAAAAdk/d_Pa88cDi-k/s320/device-2015-01-25-161024.png)
