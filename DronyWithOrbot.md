@@ -15,9 +15,11 @@ Not Manual and localhost 8020.
 
 Drony currently only redirect traffic from vpn to Orbot.
 
-Drony->Settings->Wifi->Edit local proxy ->Enable local proxy chain
+Drony->Settings->Wifi->Enable local proxy chain
 
 ![Enable local proxy chain](http://3.bp.blogspot.com/-O-YSKkZ_Y3Y/VewVV3OHrhI/AAAAAAAAAho/gk2s1mAvw7U/s320/enable_local_proxy_chain.png)
+
+Drony->Settings->Wifi->Edit local proxy chain
 
 Enable Orbot as local proxy. Long press and select Enable. In not installed click Install to install it from Google Play.
 
