@@ -34,5 +34,7 @@ If all goes okey, Orbot will use Drony to create connection.
 ![Notificatinon if all set okey](http://2.bp.blogspot.com/-U8E-enG7Jqg/VMUM785StQI/AAAAAAAAAd8/X62JxvnJoZA/s320/notifications.png)
 ![Orbot working okey](http://1.bp.blogspot.com/-mfWkDAL1TGI/VMUM9oxo0JI/AAAAAAAAAeE/3YjN27-y6KA/s320/check_tor_chrome.png)
 
+Now you need to make some rules that will have action result LOCAL CHAIN PROXY.
+
 Drony will then redirect all other apps traffic to Orbot SOCKS server. 
 
